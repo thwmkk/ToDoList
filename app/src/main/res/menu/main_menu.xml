@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/menu_disciplines" android:title="Дисциплины"/>
+    <item android:id="@+id/menu_schedule" android:title="Расписание"/>
+    <item android:id="@+id/menu_statistics" android:title="Статистика"/>
+    <item android:id="@+id/menu_notifications" android:title="Уведомления"/>
+    <item android:id="@+id/menu_logout" android:title="Выйти"/>
+</menu>
